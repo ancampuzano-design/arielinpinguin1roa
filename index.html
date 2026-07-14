@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Cars</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        nav{
+            background:#222;
+            text-align:center;
+            padding:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 20px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .hero{
+            background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80") center/cover;
+            height:500px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h2{
+            background:rgba(0,0,0,0.6);
+            padding:20px;
+            border-radius:10px;
+            font-size:40px;
+        }
+
+        section{
+            padding:50px;
+            text-align:center;
+        }
+
+        h2{
+            margin-bottom:20px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .card{
+            width:300px;
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 5px 10px rgba(0,0,0,.2);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:15px;
+        }
+
+        .card p{
+            margin:15px;
+        }
+
+        .boton{
+            display:inline-block;
+            background:black;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+            margin-top:20px;
+        }
+
+        .boton:hover{
+            background:gold;
+            color:black;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Luxury Cars</h1>
+    <p>Elegancia, velocidad e innovación.</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#marcas">Marcas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <h2>Descubre los mejores autos de lujo del mundo</h2>
+</section>
+
+<section id="modelos">
+    <h2>Modelos Destacados</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80" alt="Ferrari">
+            <h3>Ferrari SF90</h3>
+            <p>Superdeportivo híbrido con más de 1000 caballos de fuerza.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="Lamborghini">
+            <h3>Lamborghini Huracán</h3>
+            <p>Diseño agresivo y un potente motor V10 para una experiencia única.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Rolls Royce">
+            <h3>Rolls-Royce Phantom</h3>
+            <p>Máximo nivel de lujo, confort y exclusividad.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="marcas">
+    <h2>Marcas de Lujo</h2>
+
+    <p>
+        Ferrari, Lamborghini, Rolls-Royce, Bentley, Porsche, Bugatti,
+        Aston Martin y Mercedes-Benz representan el más alto nivel de
+        tecnología, diseño y rendimiento automotriz.
+    </p>
+
+    <br>
+
+    <a class="boton" href="https://www.lamborghini.com" target="_blank">
+        Visitar Lamborghini
+    </a>
+
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <p>Email: luxurycars@email.com</p>
+    <p>Teléfono: +593 999 999 999</p>
+</section>
+
+<footer>
+    <p>© 2026 Luxury Cars | Página creada en HTML y CSS</p>
+</footer>
+
+</body>
+</html>
